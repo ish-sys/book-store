@@ -79,7 +79,7 @@ function AdminBooks() {
     if(token){
       getAllUsers()
     }
-  },[])
+  },[token])
 
   return (
     <>
@@ -232,7 +232,7 @@ function AdminBooks() {
           {activeTab === "users" && (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-              {allUsers?.length>0?allUsers.map((item)=>(
+              {allUsers?.length>0?allUsers?.map((item)=>(
                 <div className="bg-white rounded-xl shadow-lg p-5">
 
                 <div className="flex items-center gap-4">
