@@ -1,0 +1,1 @@
+export const server_url="https://book-store-backend-ikai.onrender.com"
