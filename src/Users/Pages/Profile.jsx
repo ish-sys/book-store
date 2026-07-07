@@ -1,7 +1,7 @@
 // Profile.jsx
 
 import React, { useEffect, useState } from "react";
-import Header from "../components/Header";
+import Header from "../Components/Header";
 import Edit from "../Components/Edit";
 import { Tabs, TabItem, Card, Button } from "flowbite-react";
 import { HiUserCircle, HiAdjustments } from "react-icons/hi";
